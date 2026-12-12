@@ -6,3 +6,5 @@
 plugins
 user_trunk.yaml
 user.yaml
+.env
+.env.*
